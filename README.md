@@ -184,4 +184,5 @@ All notifications share the same data (recipient and message) and the same `send
 
 ## AI tool statement
 
-I used AI tools to explain concepts and how to implement them, as well as to test the programs I wrote.
+I used AI tools to explain concepts and how to implement them, as well as to write some code for me.
+
